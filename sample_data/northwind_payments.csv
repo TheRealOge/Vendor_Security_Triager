@@ -1,0 +1,15 @@
+id,question,answer,evidence
+VENDOR,Vendor name,Northwind Payments (fictional),
+IAM-01,Is MFA enforced for all user and administrator access?,Yes,
+IAM-02,Does the service support SAML or OIDC single sign-on for customer users?,Planned for next year,
+DATA-01,Is customer data encrypted at rest?,Yes,AES-256 via AWS KMS; key policy attached
+DATA-02,Is all data in transit protected with TLS 1.2 or higher?,Yes,
+DATA-03,Is customer data used to train or fine-tune AI models?,Only anonymized data where applicable,
+SOC2-01,Do you have a current SOC 2 Type II report?,Yes,SOC 2 Type II report attached
+SOC2-02,What is the end date of the SOC 2 report period?,2025-06-30,
+SOC2-03,List any exceptions noted by the service auditor.,2 exceptions: terminated user access not removed within SLA; change approvals missing for 3 of 25 samples,
+SOC2-04,List complementary user entity controls (CUECs).,Customer manages user provisioning; customer reviews access quarterly,
+PT-01,Date of last external penetration test (YYYY-MM-DD),2025-02-14,
+IR-01,Will you notify us of a security incident affecting our data within 72 hours?,We follow industry standard notification practices,
+TP-01,Are all sub-processors disclosed?,Yes,Sub-processor list v4 (AWS us-east-1; Twilio; Zendesk)
+BCP-01,How often is your disaster recovery plan tested?,Periodically,
